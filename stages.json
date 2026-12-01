@@ -1,0 +1,110 @@
+{
+ "job": "Grievesons Yard, Ouseburn, Newcastle NE6 - Block B: apartments (Levels 4-7) over commercial (Level 3) on an RC podium car park",
+ "revision": "A",
+ "stages": [
+  {
+   "n": 1,
+   "title": "Level 2 - RC podium car park (by others)",
+   "desc": "Level 2 car park / undercroft (+12.20) and the Level 3 transfer slab: RC podium by others, not ICF, not priced.",
+   "files": [
+    {
+     "glb": "stage-1.glb",
+     "part": null,
+     "label": null,
+     "bytes": 4364
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Level 3 - ICF (8in XR35) + transfer structure",
+   "desc": "Level 3 commercial / entrance gallery (+15.80, Byker Bank pavement): 8in XR35 external walls and the stair core, 7 courses. Glazed shopfront to the east gallery. Transfer beams 300x500 + columns 300x300 under the Level 4 walls that do not land on a Level 3 wall - indicative, BY OTHERS (engineer).",
+   "files": [
+    {
+     "glb": "stage-2.glb",
+     "part": null,
+     "label": null,
+     "bytes": 1338788
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Level 4 - floor + ICF walls",
+   "desc": "Level 4: precast hollowcore floor bearing into the ICF core (by others), then the 6in XR35 external envelope and the 6in Std separating / corridor / stair-core walls, 6 courses. Stack joints (red) where the runs are off the Nudura Bond.",
+   "files": [
+    {
+     "glb": "stage-3.glb",
+     "part": null,
+     "label": null,
+     "bytes": 2298964
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Level 5 - floor + ICF walls",
+   "desc": "Level 5: precast hollowcore floor bearing into the ICF core (by others), then the 6in XR35 external envelope and the 6in Std separating / corridor / stair-core walls, 7 courses. Stack joints (red) where the runs are off the Nudura Bond.",
+   "files": [
+    {
+     "glb": "stage-4.glb",
+     "part": null,
+     "label": null,
+     "bytes": 2798336
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Level 6 - floor + ICF walls",
+   "desc": "Level 6: precast hollowcore floor bearing into the ICF core (by others), then the 6in XR35 external envelope and the 6in Std separating / corridor / stair-core walls, 6 courses. Stack joints (red) where the runs are off the Nudura Bond.",
+   "files": [
+    {
+     "glb": "stage-5.glb",
+     "part": null,
+     "label": null,
+     "bytes": 2320996
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Level 7 - floor, ICF + SFS (by others) + steels",
+   "desc": "Level 7 (+27.80): walls over an ICF wall core below are ICF (6in XR35 / 6in Std) up to the parapet course; the two ~4.1 m gaps over the east bays are bridged by UB steels (indicative, by others) with the ICF running through. Walls off the line of the walls below (stair / lift enclosure, north + west set-backs, ~28 m) = SFS steel framing BY OTHERS, indicative profiles. BUILDING HEIGHT 15.6 m (Level 7 FFL +27.80 above the lowest adjoining ground +12.20) - within the 11-18 m band of Approved Document B. All fire detailing (cavity barriers, cavity closers, external wall materials and their classification) is governed by Building Control and the project fire engineer; BuildEase / Nudura take no fire design responsibility.",
+   "files": [
+    {
+     "glb": "stage-6.glb",
+     "part": null,
+     "label": null,
+     "bytes": 2402720
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Roof",
+   "desc": "Flat roof: hollowcore roof deck bearing into the ICF, the ICF up as the parapet; bio-solar + PV build-up by others.",
+   "files": [
+    {
+     "glb": "stage-7.glb",
+     "part": null,
+     "label": null,
+     "bytes": 26888
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Windows, doors, stairs + partitions (by others)",
+   "desc": "Joinery from the Stage 4 plans and elevations (sizes, heads and sills to be confirmed from the window schedule), the core stair and the internal partitions as plain walls - all by others, shown for coordination.",
+   "files": [
+    {
+     "glb": "stage-8.glb",
+     "part": null,
+     "label": null,
+     "bytes": 554408
+    }
+   ]
+  }
+ ]
+}

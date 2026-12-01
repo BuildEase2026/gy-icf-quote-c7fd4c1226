@@ -1,0 +1,388 @@
+{
+ "portal": "BuildEase ICF Project Environment",
+ "project": {
+  "client": "Wannop Ltd",
+  "job": "Grievesons Yard, Ouseburn, Newcastle NE6 - Block B: apartments (Levels 4-7) over commercial (Level 3) on an RC podium car park",
+  "number_prefix": "ES26-027",
+  "status": "QUOTATION",
+  "revision": "A",
+  "model_title": "ES26-027 Grievesons Yard, Ouseburn, Newcastle NE6 - Block B: apartments (Levels 4-7) over commercial (Level 3) on an RC podium car park - Quotation A"
+ },
+ "default_view": "stage-1",
+ "views": [
+  {
+   "id": "stage-1",
+   "kind": "stage",
+   "n": 1,
+   "title": "Level 2 - RC podium car park (by others)",
+   "desc": "Level 2 car park / undercroft (+12.20) and the Level 3 transfer slab: RC podium by others, not ICF, not priced.",
+   "focus": false
+  },
+  {
+   "id": "stage-2",
+   "kind": "stage",
+   "n": 2,
+   "title": "Level 3 - ICF (8in XR35) + transfer structure",
+   "desc": "Level 3 commercial / entrance gallery (+15.80, Byker Bank pavement): 8in XR35 external walls and the stair core, 7 courses. Glazed shopfront to the east gallery. Transfer beams 300x500 + columns 300x300 under the Level 4 walls that do not land on a Level 3 wall - indicative, BY OTHERS (engineer).",
+   "focus": false
+  },
+  {
+   "id": "stage-3",
+   "kind": "stage",
+   "n": 3,
+   "title": "Level 4 - floor + ICF walls",
+   "desc": "Level 4: precast hollowcore floor bearing into the ICF core (by others), then the 6in XR35 external envelope and the 6in Std separating / corridor / stair-core walls, 6 courses. Stack joints (red) where the runs are off the Nudura Bond.",
+   "focus": false
+  },
+  {
+   "id": "stage-4",
+   "kind": "stage",
+   "n": 4,
+   "title": "Level 5 - floor + ICF walls",
+   "desc": "Level 5: precast hollowcore floor bearing into the ICF core (by others), then the 6in XR35 external envelope and the 6in Std separating / corridor / stair-core walls, 7 courses. Stack joints (red) where the runs are off the Nudura Bond.",
+   "focus": false
+  },
+  {
+   "id": "stage-5",
+   "kind": "stage",
+   "n": 5,
+   "title": "Level 6 - floor + ICF walls",
+   "desc": "Level 6: precast hollowcore floor bearing into the ICF core (by others), then the 6in XR35 external envelope and the 6in Std separating / corridor / stair-core walls, 6 courses. Stack joints (red) where the runs are off the Nudura Bond.",
+   "focus": false
+  },
+  {
+   "id": "stage-6",
+   "kind": "stage",
+   "n": 6,
+   "title": "Level 7 - floor, ICF + SFS (by others) + steels",
+   "desc": "Level 7 (+27.80): walls over an ICF wall core below are ICF (6in XR35 / 6in Std) up to the parapet course; the two ~4.1 m gaps over the east bays are bridged by UB steels (indicative, by others) with the ICF running through. Walls off the line of the walls below (stair / lift enclosure, north + west set-backs, ~28 m) = SFS steel framing BY OTHERS, indicative profiles. BUILDING HEIGHT 15.6 m (Level 7 FFL +27.80 above the lowest adjoining ground +12.20) - within the 11-18 m band of Approved Document B. All fire detailing (cavity barriers, cavity closers, external wall materials and their classification) is governed by Building Control and the project fire engineer; BuildEase / Nudura take no fire design responsibility.",
+   "focus": false
+  },
+  {
+   "id": "stage-7",
+   "kind": "stage",
+   "n": 7,
+   "title": "Roof",
+   "desc": "Flat roof: hollowcore roof deck bearing into the ICF, the ICF up as the parapet; bio-solar + PV build-up by others.",
+   "focus": false
+  },
+  {
+   "id": "stage-8",
+   "kind": "stage",
+   "n": 8,
+   "title": "Windows, doors, stairs + partitions (by others)",
+   "desc": "Joinery from the Stage 4 plans and elevations (sizes, heads and sills to be confirmed from the window schedule), the core stair and the internal partitions as plain walls - all by others, shown for coordination.",
+   "focus": false
+  },
+  {
+   "id": "elev-S",
+   "kind": "elevation",
+   "n": 8,
+   "title": "East elevation (Byker Bank)",
+   "dir": [
+    0.0,
+    0.12,
+    1.0
+   ],
+   "desc": "Complete structure seen from the east."
+  },
+  {
+   "id": "elev-N",
+   "kind": "elevation",
+   "n": 8,
+   "title": "West elevation (courtyard)",
+   "dir": [
+    0.0,
+    0.12,
+    -1.0
+   ],
+   "desc": "Complete structure seen from the west."
+  },
+  {
+   "id": "elev-E",
+   "kind": "elevation",
+   "n": 8,
+   "title": "North elevation (alley)",
+   "dir": [
+    1.0,
+    0.12,
+    0.0
+   ],
+   "desc": "Complete structure seen from the north."
+  },
+  {
+   "id": "elev-W",
+   "kind": "elevation",
+   "n": 8,
+   "title": "South elevation",
+   "dir": [
+    -1.0,
+    0.12,
+    0.0
+   ],
+   "desc": "Complete structure seen from the south."
+  }
+ ],
+ "stages": [
+  {
+   "n": 1,
+   "title": "Level 2 - RC podium car park (by others)",
+   "desc": "Level 2 car park / undercroft (+12.20) and the Level 3 transfer slab: RC podium by others, not ICF, not priced.",
+   "files": [
+    {
+     "glb": "stage-1.glb",
+     "part": null,
+     "label": null,
+     "bytes": 4364
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Level 3 - ICF (8in XR35) + transfer structure",
+   "desc": "Level 3 commercial / entrance gallery (+15.80, Byker Bank pavement): 8in XR35 external walls and the stair core, 7 courses. Glazed shopfront to the east gallery. Transfer beams 300x500 + columns 300x300 under the Level 4 walls that do not land on a Level 3 wall - indicative, BY OTHERS (engineer).",
+   "files": [
+    {
+     "glb": "stage-2.glb",
+     "part": null,
+     "label": null,
+     "bytes": 1338788
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Level 4 - floor + ICF walls",
+   "desc": "Level 4: precast hollowcore floor bearing into the ICF core (by others), then the 6in XR35 external envelope and the 6in Std separating / corridor / stair-core walls, 6 courses. Stack joints (red) where the runs are off the Nudura Bond.",
+   "files": [
+    {
+     "glb": "stage-3.glb",
+     "part": null,
+     "label": null,
+     "bytes": 2298964
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Level 5 - floor + ICF walls",
+   "desc": "Level 5: precast hollowcore floor bearing into the ICF core (by others), then the 6in XR35 external envelope and the 6in Std separating / corridor / stair-core walls, 7 courses. Stack joints (red) where the runs are off the Nudura Bond.",
+   "files": [
+    {
+     "glb": "stage-4.glb",
+     "part": null,
+     "label": null,
+     "bytes": 2798336
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Level 6 - floor + ICF walls",
+   "desc": "Level 6: precast hollowcore floor bearing into the ICF core (by others), then the 6in XR35 external envelope and the 6in Std separating / corridor / stair-core walls, 6 courses. Stack joints (red) where the runs are off the Nudura Bond.",
+   "files": [
+    {
+     "glb": "stage-5.glb",
+     "part": null,
+     "label": null,
+     "bytes": 2320996
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Level 7 - floor, ICF + SFS (by others) + steels",
+   "desc": "Level 7 (+27.80): walls over an ICF wall core below are ICF (6in XR35 / 6in Std) up to the parapet course; the two ~4.1 m gaps over the east bays are bridged by UB steels (indicative, by others) with the ICF running through. Walls off the line of the walls below (stair / lift enclosure, north + west set-backs, ~28 m) = SFS steel framing BY OTHERS, indicative profiles. BUILDING HEIGHT 15.6 m (Level 7 FFL +27.80 above the lowest adjoining ground +12.20) - within the 11-18 m band of Approved Document B. All fire detailing (cavity barriers, cavity closers, external wall materials and their classification) is governed by Building Control and the project fire engineer; BuildEase / Nudura take no fire design responsibility.",
+   "files": [
+    {
+     "glb": "stage-6.glb",
+     "part": null,
+     "label": null,
+     "bytes": 2402720
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Roof",
+   "desc": "Flat roof: hollowcore roof deck bearing into the ICF, the ICF up as the parapet; bio-solar + PV build-up by others.",
+   "files": [
+    {
+     "glb": "stage-7.glb",
+     "part": null,
+     "label": null,
+     "bytes": 26888
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Windows, doors, stairs + partitions (by others)",
+   "desc": "Joinery from the Stage 4 plans and elevations (sizes, heads and sills to be confirmed from the window schedule), the core stair and the internal partitions as plain walls - all by others, shown for coordination.",
+   "files": [
+    {
+     "glb": "stage-8.glb",
+     "part": null,
+     "label": null,
+     "bytes": 554408
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "quote",
+   "title": "Quotation",
+   "note": "The Nudura proposal Rev A for Block B (supply of the ICF materials and accessories, the BuildEase pre-cut service, alignment hire and haulage), with the pallet stack sheets and the artic load plans.",
+   "zip": {
+    "file": "downloads/ES26-027 Quotation.zip",
+    "bytes": 1410080,
+    "count": 3
+   },
+   "docs": [
+    {
+     "id": "ES26-027-LP-01",
+     "title": "Artic Load Plans - Block B",
+     "file": "docs/quote/ES26-027-LP-01 Artic Load Plans - Block B.pdf",
+     "pages": 9,
+     "thumb": "thumbs/ES26-027-LP-01.png",
+     "bytes": 50916,
+     "number": "ES26-027-LP-01",
+     "view": "stage-1",
+     "view_opts": {}
+    },
+    {
+     "id": "ES26-027-PR-01",
+     "title": "Nudura Proposal Rev A - Block B",
+     "file": "docs/quote/ES26-027-PR-01 Nudura Proposal Rev A - Block B.pdf",
+     "pages": 6,
+     "thumb": "thumbs/ES26-027-PR-01.png",
+     "bytes": 403516,
+     "number": "ES26-027-PR-01",
+     "view": "stage-1",
+     "view_opts": {}
+    },
+    {
+     "id": "ES26-027-PS-01",
+     "title": "Pallet Stack Sheets - Block B",
+     "file": "docs/quote/ES26-027-PS-01 Pallet Stack Sheets - Block B.pdf",
+     "pages": 82,
+     "thumb": "thumbs/ES26-027-PS-01.png",
+     "bytes": 1261916,
+     "number": "ES26-027-PS-01",
+     "view": "stage-1",
+     "view_opts": {}
+    }
+   ]
+  },
+  {
+   "id": "draw",
+   "title": "ICF drawings - Block B",
+   "note": "The ICF general arrangement for each level, the elevations and a section.",
+   "zip": {
+    "file": "downloads/ES26-027 ICF drawings - Block B.zip",
+    "bytes": 913696,
+    "count": 8
+   },
+   "docs": [
+    {
+     "id": "ES26-027-GA-01",
+     "title": "Level 3 (ground - commercial, +15.800) ICF General Arrangement",
+     "file": "docs/draw/ES26-027-GA-01 Level 3 (ground - commercial, +15.800) ICF General Arrangement.pdf",
+     "pages": 1,
+     "thumb": "thumbs/ES26-027-GA-01.png",
+     "bytes": 63461,
+     "number": "ES26-027-GA-01",
+     "view": "stage-1",
+     "view_opts": {}
+    },
+    {
+     "id": "ES26-027-GA-02",
+     "title": "Level 4 (+18.800) ICF General Arrangement",
+     "file": "docs/draw/ES26-027-GA-02 Level 4 (+18.800) ICF General Arrangement.pdf",
+     "pages": 1,
+     "thumb": "thumbs/ES26-027-GA-02.png",
+     "bytes": 75866,
+     "number": "ES26-027-GA-02",
+     "view": "stage-2",
+     "view_opts": {}
+    },
+    {
+     "id": "ES26-027-GA-03",
+     "title": "Level 5 (+21.800) ICF General Arrangement",
+     "file": "docs/draw/ES26-027-GA-03 Level 5 (+21.800) ICF General Arrangement.pdf",
+     "pages": 1,
+     "thumb": "thumbs/ES26-027-GA-03.png",
+     "bytes": 73685,
+     "number": "ES26-027-GA-03",
+     "view": "stage-1",
+     "view_opts": {}
+    },
+    {
+     "id": "ES26-027-GA-04",
+     "title": "Level 6 (+24.800) ICF General Arrangement",
+     "file": "docs/draw/ES26-027-GA-04 Level 6 (+24.800) ICF General Arrangement.pdf",
+     "pages": 1,
+     "thumb": "thumbs/ES26-027-GA-04.png",
+     "bytes": 78036,
+     "number": "ES26-027-GA-04",
+     "view": "stage-1",
+     "view_opts": {}
+    },
+    {
+     "id": "ES26-027-GA-05",
+     "title": "Level 7 (+27.800) + parapet ICF General Arrangement",
+     "file": "docs/draw/ES26-027-GA-05 Level 7 (+27.800) + parapet ICF General Arrangement.pdf",
+     "pages": 1,
+     "thumb": "thumbs/ES26-027-GA-05.png",
+     "bytes": 65116,
+     "number": "ES26-027-GA-05",
+     "view": "stage-1",
+     "view_opts": {}
+    },
+    {
+     "id": "ES26-027-EL-01",
+     "title": "East (Byker Bank) and West (courtyard) Elevations",
+     "file": "docs/draw/ES26-027-EL-01 East (Byker Bank) and West (courtyard) Elevations.pdf",
+     "pages": 1,
+     "thumb": "thumbs/ES26-027-EL-01.png",
+     "bytes": 369977,
+     "number": "ES26-027-EL-01",
+     "view": "elev-N",
+     "view_opts": {}
+    },
+    {
+     "id": "ES26-027-EL-02",
+     "title": "North (alley) and South Elevations",
+     "file": "docs/draw/ES26-027-EL-02 North (alley) and South Elevations.pdf",
+     "pages": 1,
+     "thumb": "thumbs/ES26-027-EL-02.png",
+     "bytes": 313974,
+     "number": "ES26-027-EL-02",
+     "view": "elev-E",
+     "view_opts": {}
+    },
+    {
+     "id": "ES26-027-SE-01",
+     "title": "Section A-A",
+     "file": "docs/draw/ES26-027-SE-01 Section A-A.pdf",
+     "pages": 1,
+     "thumb": "thumbs/ES26-027-SE-01.png",
+     "bytes": 102628,
+     "number": "ES26-027-SE-01",
+     "view": "stage-1",
+     "view_opts": {}
+    }
+   ]
+  }
+ ],
+ "focus": null,
+ "isolate_stages": false,
+ "toggles": [],
+ "download_all": {
+  "file": "downloads/ES26-027 Grievesons Yard, Ouseburn, Newcastle NE6 - Block B: apartments (Levels 4-7) over commercial (Level 3) on an RC podium car park - Quotation A.zip",
+  "bytes": 2323842,
+  "count": 11,
+  "title": "Download everything"
+ }
+}
